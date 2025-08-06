@@ -1,0 +1,364 @@
+html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: "Lato", sans-serif;
+        padding: 0;
+        margin: 0;
+        background-color: #fff7f9;
+        color: #4a3b47;
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    #nav {
+        background: linear-gradient(90deg, #ffd6e8, #ffe0f0);
+        padding: 10px 25px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    } 
+    
+    .navTop {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 80px;
+        gap: 20px;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        color: #b23b6c;
+        font-weight: 900;
+    }
+
+    .navItem .limitedOffer {
+        background-color: #b23b6c;
+        color: #fff;
+        padding: 8px 18px;
+        border-radius: 25px;
+        font-weight: bold;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: background 0.3s;
+    }
+
+    .navItem .limitedOffer:hover {
+        background-color: #922953;
+    }
+
+
+    .navbar {
+        display: flex;
+        gap: 30px;
+    }
+
+    .navbar a {
+        color: #b23b6c;
+        padding: 4px 8px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    .navbar a:hover {
+        color: #922953;
+        border-bottom: 2px solid #922953;
+    }
+
+    /* Home Section */
+    #home {
+        height: 90vh;
+        background: url(img/home\ page.jpg) center/cover no-repeat;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    #home h1 {
+        font-size: 2.7rem;
+        color: #fff;
+        background-color: rgba(178, 59, 108, 0.7);
+        padding: 15px 20px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+    }   
+
+    #home button {
+        padding: 12px 25px;
+        margin: 10px;
+        border: none;
+        background-color: #b23b6c;
+        color: white;
+        border-radius: 30px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    #home button:hover {
+        background-color: #922953;
+    }
+
+    .homeButtons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    /* Menu Section */
+    #menu {
+        padding: 50px 20px;
+        background-color: #fff0f5;
+        text-align: center;
+    }
+
+    #menu h1 {
+        font-size: 3.3rem;
+        color: #b23b6c;
+        margin-bottom: 30px;
+    }
+
+    .cupcakeMenu {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 25px;
+    }
+
+    .cupcakeItem {
+        background-color: #ffffff;
+        border-radius: 15px;
+        padding: 15px;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        transition: transform 0.2s;
+    }
+
+    .cupcakeItem:hover {
+        transform: translateY(-5px);
+    }
+
+    .cupcakeItem img {
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .cupcakeItem h3 {
+        color: #b23b6c;
+        margin: 12px 0 5px;
+    }
+
+    .price {
+        font-weight: bold;
+        color: #555;
+    }
+
+    .addToCart {
+        background-color: #ff92b1;
+        color: #fff;
+        padding: 8px 14px;
+        border: none;
+        border-radius: 8px;
+        margin-top: 10px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    .addToCart:hover {
+        background-color: #d76b89;
+    }
+
+    /* Checkout Form */
+   .checkoutForm {
+        max-width: 550px;
+        margin: 40px auto;
+        background-color: #ffeaf1;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .checkoutForm h2 {
+        color: #b23b6c;
+        margin-bottom: 20px;
+    }
+
+    .payInput, .payInput.sm {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 12px;
+    }
+
+    .payInput.sm {
+        width: 32%;
+        display: inline-block;
+        margin-right: 2%;
+    }
+
+    .payTitle {
+        color: #b23b6c;
+        margin-top: 25px;
+        margin-bottom: 10px;
+        font-size: 1.3rem;
+    }
+
+    .payButton {
+        background-color: #b23b6c;
+        color: white;
+        width: 100%;
+        padding: 12px;
+        border: none;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .payButton:hover {
+        background-color: #922953;
+        text-align: center;
+    }
+
+    .close {
+        float: right;
+        font-size: 1.3rem;
+        cursor: pointer;
+        color: #922953;
+    }
+
+
+    /* Custom Order Section */
+    #custom {
+        padding: 50px 20px;
+        background-color: #fff6fa;
+    }
+
+    #custom h1 {
+        font-size: 3.3rem;
+        text-align: center;
+        color: #b23b6c;
+    }
+
+    #custom h2 {
+        text-align: center;
+        color: #b23b6c;
+    }
+
+     #custom p {
+        text-align: center;
+        color: #922953;
+    }
+
+    .formRow {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        margin-top: 30px;
+    }
+
+    .formGroup {
+        flex: 1;
+        min-width: 300px;
+        padding-right: 10px;
+        }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+    }
+
+    .toppings-section {
+        display: flex;
+        gap: 40px;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .topping-category {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .productButton {
+        padding: 12px 25px;
+        margin: 10px;
+        border: none;
+        background-color: #b23b6c;
+        color: white;
+        border-radius: 30px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s;
+        text-align: center;
+    }
+
+    .payment {
+        max-width: 550px;
+        margin: 40px auto;
+        background-color: #ffeaf1;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .payment h2 {
+        color: #b23b6c;
+        margin-bottom: 20px;
+    }
+
+    .payInput, .payInput.sm {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 12px;
+    }
+
+    .payInput.sm {
+        width: 32%;
+        display: inline-block;
+        margin-right: 2%;
+    }
+
+    .payTitle {
+        color: #b23b6c;
+        margin-top: 25px;
+        margin-bottom: 10px;
+        font-size: 1.3rem;
+    }
+
+    .payButton {
+        background-color: #b23b6c;
+        color: white;
+        width: 100%;
+        padding: 12px;
+        border: none;
+        font-size: 1rem;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+
+    .payButton:hover {
+        background-color: #922953;
+    }
+
+    .close {
+        float: right;
+        font-size: 1.3rem;
+        cursor: pointer;
+        color: #922953;
+    }
+
+
+        
+
+
+
+
+

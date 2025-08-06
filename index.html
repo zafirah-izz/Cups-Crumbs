@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+
+  <title>Cups & Crumbs</title>
+</head>
+
+<body>
+  <nav id="nav">
+  <div class="navTop">
+    <h1 class="logo">Cups&Crumbs</h1>
+    
+    <div class="navbar">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#custom">Custom Order</a>
+    </div>
+
+    <div class="navItem">
+      <span class="limitedOffer" onclick="location.href='admin.php';" style="cursor: pointer;">
+        Admin
+      </span>
+    </div>
+  </div>
+</nav>
+
+  <section class="page" id="home">
+    <h1>DISCOVER HAPPINESS IN EVERY BITE</h1>
+    <div class="homeButtons">
+      <button class="viewMenu">View Menu</button>
+      <button class="customOrder">Custom Order</button>
+    </div>
+  </section>
+
+  <section class="page" id="menu">
+    <h1>Our Cupcakes</h1>
+    <div class="cupcakeMenu">
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/EARL GREY&HONEY.png" alt="Earl Grey&Honey">
+        <h3>Earl Grey&Honey</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Earl Grey&Honey" data-price="4.00">Add to Cart</button>
+      </div>
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/SALTED CARAMEL.png" alt="Salted Caramel">
+        <h3>Salted Caramel</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Salted Caramel" data-price="4.00">Add to Cart</button>
+      </div>
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/MATCHA STRAWBERRY.png" alt="Matcha Strawberry">
+        <h3>Matcha Strawberry</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Matcha Strawberry" data-price="4.00">Add to Cart</button>
+      </div>
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/STRAWBERRY LEMON.png" alt="Strawberry Lemon">
+        <h3>Strawberry Lemon</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Strawberry Lemon" data-price="4.00">Add to Cart</button>
+      </div>
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/BLUEBERRY LEMON.png" alt="Blueberry Lemon">
+        <h3>Blueberry Lemon</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Blueberry Lemon" data-price="4.00">Add to Cart</button>
+      </div>
+      <div class="cupcakeItem">
+        <img src="./img/menu cupcakes/MANGO LEMON.png" alt="Mango Lemon">
+        <h3>Mango Lemon</h3>
+        <p class="price">RM 4.00</p>
+        <button class="addToCart" data-name="Mango Lemon" data-price="4.00">Add to Cart</button>
+      </div>
+    </div>
+
+    
+    <div class="checkoutForm" id="checkoutForm" style="display: none; margin-top: 40px;">
+      <h2>Order Form</h2>
+      <form id="orderForm" action="data.php" method="post">
+        <span class="close">X</span>
+
+         <label>No.</label>
+        <input type="number" name="number" class="payInput" required>
+        <br>
+
+        <label for="productName">Cupcake</label>
+        <input type="text" id="productName" name="productName" readonly />
+
+        <label for="price">Unit Price (RM)</label>
+        <input type="text" id="price" name="price" readonly />
+
+        <div class="payment" style="display: none;">
+
+        <label>Quantity</label>
+        <input type="number" name="quantity" min="1" max="200" class="payInput" required />
+        <br>
+
+        <label>Pickup / Delivery Date</label>
+        <input type="date" name="pickupDeliveryDate" class="payInput" required />
+        <br>
+
+        <label>Time</label>
+        <input type="time" name="time" class="payInput" required />
+        <br>
+
+        <label>Additional Notes (Optional)</label>
+        <input type="text" name="additionalNotes" class="payInput" />
+        <br>
+
+        <label>Name</label>
+        <input type="text" name="name" placeholder="John Doe" class="payInput" required />
+        <br>
+
+        <label>Phone Number</label>
+        <input type="text" name="phoneNumber" placeholder="+0612 345 6781" class="payInput" required />
+        <br>
+
+        <label>Address</label>
+        <input type="text" name="address" placeholder="Elton St 21 22-145" class="payInput" required />
+        <br>
+
+        <button type="submit" class="payButton">Submit Order</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="page" id="custom">
+    <h1>Custom cupcake</h1>
+    <h2>Create Your Dream Cupcake</h2>
+    <p>Mix & match your base, frosting, toppings and more!</p>
+
+    <form id="customForm" action="data.php" method="post">
+      <div class="formRow">
+
+        <div class="formGroup">
+          <h3>Choose Base</h3>
+          <label><input type="radio" name="base" value="Vanilla"> Vanilla</label><br>
+          <label><input type="radio" name="base" value="Chocolate"> Chocolate</label><br>
+          <label><input type="radio" name="base" value="Red Velvet"> Red Velvet</label><br>
+          <label><input type="radio" name="base" value="Matcha"> Matcha</label><br>
+        </div>
+
+        <div class="formGroup">
+          <h3>Choose Frosting</h3>
+          <label><input type="radio" name="frosting" value="Cream Cheese"> Cream Cheese</label><br>
+          <label><input type="radio" name="frosting" value="Chocolate Ganache"> Chocolate Ganache</label><br>
+          <label><input type="radio" name="frosting" value="Vanilla Buttercream"> Vanilla Buttercream</label><br>
+          <label><input type="radio" name="frosting" value="Matcha Whipped Cream"> Matcha Whipped Cream</label><br>
+        </div>
+
+        <div class="formGroup">
+          <h3>Choose Toppings</h3>
+          <div class="toppings-section">
+            <div class="topping-category">
+              <strong>Fruits</strong><br>
+              <label><input type="checkbox" name="toppings[]" value="Strawberry"> Strawberry</label>
+              <label><input type="checkbox" name="toppings[]" value="Blueberries"> Blueberries</label>
+              <label><input type="checkbox" name="toppings[]" value="Cherries"> Cherries</label>
+              <label><input type="checkbox" name="toppings[]" value="Mango Cubes"> Mango Cubes</label>
+            </div>
+
+            <div class="topping-category">
+              <strong>Crumbs</strong><br>
+              <label><input type="checkbox" name="toppings[]" value="Oreo Crumbs"> Oreo Crumbs</label>
+              <label><input type="checkbox" name="toppings[]" value="Lotus Crumbs"> Lotus Crumbs</label>
+              <label><input type="checkbox" name="toppings[]" value="Cookie Crumbs"> Cookie Crumbs</label>
+              <label><input type="checkbox" name="toppings[]" value="Biscuit Pieces"> Biscuit Pieces</label>
+            </div>
+
+            <div class="topping-category">
+              <strong>Drizzles & Sauces</strong><br>
+              <label><input type="checkbox" name="toppings[]" value="Chocolate Drizzle"> Chocolate Drizzle</label>
+              <label><input type="checkbox" name="toppings[]" value="Caramel Drizzle"> Caramel Drizzle</label>
+              <label><input type="checkbox" name="toppings[]" value="Strawberry Sauce"> Strawberry Sauce</label>
+              <label><input type="checkbox" name="toppings[]" value="Blueberry Sauce"> Blueberry Sauce</label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="productButton">Order Now!</button>
+      <div class="payment" style="display: none; margin-top: 40px;">
+        <h2 class="payTitle">Order Form</h2>
+        <form id="orderForm" action="data.php" method="post">
+        <span class="close">X</span>
+
+         <label>No.</label>
+        <input type="number" name="number" class="payInput" required>
+        <br>
+
+        <label>Quantity</label>
+        <input type="number" name="quantity" min="1" max="200" class="payInput" required>
+        <br>
+
+        <label>Pickup / Delivery Date</label>
+        <input type="date" name="pickupDeliveryDate" class="payInput" required>
+        <br>
+
+        <label>Time</label>
+        <input type="time" name="time" class="payInput" required>
+        <br>
+
+        <label>Additional Notes (Optional)</label>
+        <input type="text" name="additionalNotes" class="payInput">
+        <br>
+
+        <label>Name</label>
+        <input type="text" name="name" placeholder="John Doe" class="payInput" required>
+        <br>
+
+        <label>Phone Number</label>
+        <input type="text" name="phoneNumber" placeholder="+0612 345 6781" class="payInput" required>
+        <br>
+
+        <label>Address</label>
+        <input type="text" name="address" placeholder="Elton St 21 22-145" class="payInput" required>
+        <br>
+
+        <button type="submit" class="payButton">Submit Order</button>
+       
+      </div>
+    </form>
+  </section>
+
+</body>
+
+</html>
